@@ -1,0 +1,1 @@
+{"description":"SDET interview preparation: Q&A, roadmap, and tested TypeScript coding exercises","engines":{"node":">=22.6"},"license":"MIT","name":"sdet-interview-prep","private":true,"scripts":{"test":"node --test \"coding/**/*.test.ts\""},"type":"module","version":"1.0.0"}
